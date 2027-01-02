@@ -17,7 +17,7 @@ const fraunces = Fraunces({
   display: "swap",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://gurujitravels.example";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://gurujitravels.vercel.app";
 
 export const viewport: Viewport = {
   themeColor: "#0b1f3a",
