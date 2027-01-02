@@ -1,3 +1,4 @@
+import { randomBytes } from "crypto";
 import { NextResponse } from "next/server";
 import { enquirySchema } from "@/lib/validation";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
@@ -52,31 +53,40 @@ export async function POST(request: Request) {
     }
 
     const d = parsed.data;
-    const { data, error } = await supabase
-      .from("enquiries")
-      .insert({
-        customer_name: d.customer_name,
-        phone: d.phone,
-        email: d.email,
-        destination: d.destination,
-        package_name: d.package_name || null,
-        travel_date: d.travel_date || null,
-        travellers: d.travellers,
-        days: d.days,
-        budget: d.budget || null,
-        special_requirements: d.special_requirements || null,
-        status: "new",
-        admin_notes: null,
-      })
-      .select("id, reference_code")
-      .single();
+    // Generate reference_code server-side so we do NOT call .select() after insert.
+    // Anonymous visitors only have INSERT RLS permission on public.enquiries (never SELECT).
+    const referenceCode = `GT-${randomBytes(4).toString("hex").toUpperCase()}`;
 
-    if (error || !data) {
+    const { error } = await supabase.from("enquiries").insert({
+      reference_code: referenceCode,
+      customer_name: d.customer_name,
+      phone: d.phone,
+      email: d.email,
+      destination: d.destination,
+      package_name: d.package_name || null,
+      travel_date: d.travel_date || null,
+      travellers: d.travellers,
+      days: d.days,
+      budget: d.budget || null,
+      special_requirements: d.special_requirements || null,
+      status: "new",
+      admin_notes: null,
+    });
+
+    if (error) {
+      console.error("[api/enquiries] Supabase insert failed:", {
+        code: error.code,
+        message: error.message,
+      });
+
+      const isMissingTable = error.code === "42P01" || error.code === "PGRST205";
       return NextResponse.json(
         {
           saved: false,
-          error:
-            "Unable to save your enquiry to the database right now. Please try again or reach us on WhatsApp.",
+          code: error.code || "DB_INSERT_ERROR",
+          error: isMissingTable
+            ? "The enquiries table does not exist in Supabase yet. Please run supabase/schema.sql in the Supabase SQL Editor, then try again."
+            : "Unable to save your enquiry to the database right now. Please try again or reach us on WhatsApp.",
         },
         { status: 500 }
       );
@@ -85,12 +95,12 @@ export async function POST(request: Request) {
     return NextResponse.json(
       {
         saved: true,
-        id: data.id,
-        reference_code: data.reference_code,
+        reference_code: referenceCode,
       },
       { status: 201 }
     );
-  } catch {
+  } catch (err) {
+    console.error("[api/enquiries] Unexpected error:", err);
     return NextResponse.json(
       {
         saved: false,

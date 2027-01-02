@@ -58,14 +58,26 @@ export async function POST(request: Request) {
     });
 
     if (error) {
+      console.error("[api/contact] Supabase insert failed:", {
+        code: error.code,
+        message: error.message,
+      });
+      const isMissingTable = error.code === "42P01" || error.code === "PGRST205";
       return NextResponse.json(
-        { saved: false, error: "Could not save your message right now. Please try again." },
+        {
+          saved: false,
+          code: error.code || "DB_INSERT_ERROR",
+          error: isMissingTable
+            ? "The contact_messages table does not exist in Supabase yet. Please run supabase/schema.sql in the Supabase SQL Editor."
+            : "Could not save your message right now. Please try again.",
+        },
         { status: 500 }
       );
     }
 
     return NextResponse.json({ saved: true }, { status: 201 });
-  } catch {
+  } catch (err) {
+    console.error("[api/contact] Unexpected error:", err);
     return NextResponse.json(
       { saved: false, error: "Unexpected server error while saving message." },
       { status: 500 }
