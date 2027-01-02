@@ -10,7 +10,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Booking & Tour Enquiry",
   description:
-    "Submit your Darjeeling, Sikkim, or Nepal tour enquiry to GURUJI TRAVELS. Receive a transparent, customized itinerary and quote.",
+    "Submit your Darjeeling, Sikkim, Nepal, or Bhutan tour enquiry to GURUJI TRAVELS. Receive a transparent, customized itinerary and quote.",
 };
 
 export default async function EnquiryPage({

@@ -49,6 +49,7 @@ export function getDestinationDisplayName(slug: string): string {
   if (slug === "darjeeling") return "Darjeeling";
   if (slug === "sikkim") return "Sikkim";
   if (slug === "nepal") return "Nepal";
+  if (slug === "bhutan") return "Bhutan";
   return slug
     .split("-")
     .map((part) => part.charAt(0).toUpperCase() + part.slice(1))

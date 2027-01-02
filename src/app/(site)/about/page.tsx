@@ -28,9 +28,9 @@ export default async function AboutPage() {
   const services = [
     {
       icon: Compass,
-      title: "Darjeeling, Sikkim & Nepal Tour Packages",
+      title: "Darjeeling, Sikkim, Nepal & Bhutan Tour Packages",
       description:
-        "Well-paced multi-day itineraries for families, couples, pilgrims, and group travellers covering East, West, North Sikkim, Darjeeling hills, and Nepal.",
+        "Well-paced multi-day itineraries for families, couples, pilgrims, and group travellers covering Darjeeling hills, East/West/North Sikkim, Nepal, and Bhutan.",
     },
     {
       icon: CarFront,
@@ -40,15 +40,15 @@ export default async function AboutPage() {
     },
     {
       icon: FileCheck2,
-      title: "Sikkim Permit & Cross-Border Guidance",
+      title: "Permit & Cross-Border Guidance",
       description:
-        "Clear ID checklists and documentation guidance for Sikkim Protected Area Permits and Nepal border travel via Panitanki / Kakarbhitta.",
+        "Clear ID checklists and documentation guidance for Sikkim Protected Area Permits, Nepal (Panitanki / Kakarbhitta), and Bhutan (Jaigaon / Phuentsholing) border travel.",
     },
     {
       icon: SlidersHorizontal,
       title: "Custom Trip Planning",
       description:
-        "Tailored routes combining Darjeeling, Gangtok, North Sikkim, Pelling, Kathmandu, or Pokhara around your exact dates and comfort level.",
+        "Tailored routes combining Darjeeling, Gangtok, North Sikkim, Pelling, Kathmandu, Pokhara, Thimphu, or Paro around your exact dates and comfort level.",
     },
     {
       icon: Ticket,
@@ -75,7 +75,7 @@ export default async function AboutPage() {
             {SITE_BRAND.tagline}
           </h1>
           <p className="text-base text-white/80 max-w-2xl leading-relaxed">
-            A dedicated tour and travel agency based on NJP Station Road, Siliguri, focused on Darjeeling, Sikkim, and Nepal.
+            A dedicated tour and travel agency based on NJP Station Road, Siliguri, focused on Darjeeling, Sikkim, Nepal, and Bhutan.
           </p>
         </div>
       </section>
@@ -173,7 +173,7 @@ export default async function AboutPage() {
               NJP Station Road, Siliguri, West Bengal
             </h2>
             <p className="text-sm sm:text-base text-white/80 leading-relaxed">
-              Siliguri and New Jalpaiguri (NJP) Railway Station connect the plains of India directly with Darjeeling, Sikkim, and the eastern Nepal border. Starting your journey here means straightforward pickups, efficient routing, and timely local coordination.
+              Siliguri and New Jalpaiguri (NJP) Railway Station connect the plains of India directly with Darjeeling, Sikkim, the eastern Nepal border, and the Jaigaon–Phuentsholing gateway to Bhutan. Starting your journey here means straightforward pickups, efficient routing, and timely local coordination.
             </p>
             <div className="pt-2 flex flex-wrap gap-3">
               <Link

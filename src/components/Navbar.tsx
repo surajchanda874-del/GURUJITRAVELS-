@@ -110,7 +110,7 @@ export function Navbar() {
                 GURUJI <span className="text-orange-500">TRAVELS</span>
               </span>
               <span className="block text-[10px] sm:text-[11px] font-semibold tracking-[0.14em] text-muted uppercase">
-                Darjeeling | Sikkim | Nepal
+                Darjeeling | Sikkim | Nepal | Bhutan
               </span>
             </div>
           </Link>

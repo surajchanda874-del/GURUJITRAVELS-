@@ -1,6 +1,6 @@
 -- ============================================================================
 -- GURUJI TRAVELS — Supabase Database Schema & Row Level Security (RLS)
--- Focus: DARJEELING | SIKKIM | NEPAL
+-- Focus: DARJEELING | SIKKIM | NEPAL | BHUTAN
 -- Location: NJP Station Road, Siliguri, West Bengal, India
 -- ============================================================================
 -- Run this entire file in Supabase Dashboard -> SQL Editor -> New Query.
@@ -260,7 +260,7 @@ create policy "contact_messages_admin_manage"
 create table if not exists public.gallery_images (
   id uuid primary key default gen_random_uuid(),
   title text not null,
-  category text not null check (category in ('Darjeeling', 'Sikkim', 'Nepal', 'Experiences')),
+  category text not null check (category in ('Darjeeling', 'Sikkim', 'Nepal', 'Bhutan', 'Experiences')),
   image_url text not null,
   caption text,
   storage_path text,

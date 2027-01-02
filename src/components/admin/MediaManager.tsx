@@ -125,6 +125,7 @@ export function MediaManager({ gallery, onChange }: MediaManagerProps) {
             <option value="Darjeeling">Darjeeling</option>
             <option value="Sikkim">Sikkim</option>
             <option value="Nepal">Nepal</option>
+            <option value="Bhutan">Bhutan</option>
             <option value="Experiences">Experiences</option>
           </select>
           <input

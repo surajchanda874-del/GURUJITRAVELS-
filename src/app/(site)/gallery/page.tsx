@@ -5,7 +5,7 @@ import { GalleryGridClient } from "@/components/GalleryGridClient";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Photo Gallery — Darjeeling, Sikkim & Nepal",
+  title: "Photo Gallery — Darjeeling, Sikkim, Nepal & Bhutan",
   description:
     "Browse photography of Darjeeling tea gardens, Toy Train, Sikkim glacial lakes, North Sikkim valleys, Kathmandu stupas, and Pokhara lakes.",
 };
@@ -24,7 +24,7 @@ export default async function GalleryPage() {
             Travel Photo Gallery
           </h1>
           <p className="text-base text-white/80 max-w-2xl leading-relaxed">
-            Explore landscapes from Darjeeling, Sikkim, and Nepal. Click any photograph to inspect it in full view.
+            Explore landscapes from Darjeeling, Sikkim, Nepal, and Bhutan. Click any photograph to inspect it in full view.
           </p>
         </div>
       </section>

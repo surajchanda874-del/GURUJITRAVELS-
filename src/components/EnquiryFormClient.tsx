@@ -299,6 +299,8 @@ export function EnquiryFormClient({
             ))}
             <option value="Darjeeling + Sikkim Combo">Darjeeling + Sikkim Combo</option>
             <option value="Darjeeling + Sikkim + Nepal">Darjeeling + Sikkim + Nepal</option>
+            <option value="Darjeeling + Sikkim + Bhutan">Darjeeling + Sikkim + Bhutan</option>
+            <option value="Nepal + Bhutan Combo">Nepal + Bhutan Combo</option>
             <option value="Custom Himalayan Tour">Custom Himalayan Tour</option>
           </select>
           {fieldErrors.destination && (

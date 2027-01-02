@@ -1,7 +1,7 @@
 # GURUJI TRAVELS
 
 **Tagline:** `YOUR JOURNEY, OUR RESPONSIBILITY.`  
-**Focus:** `DARJEELING | SIKKIM | NEPAL`  
+**Focus:** `DARJEELING | SIKKIM | NEPAL | BHUTAN`  
 **Location:** NJP Station Road, Siliguri, West Bengal, India  
 **Phone:** `+91 9382914589`, `+91 9932055203`  
 **WhatsApp:** `+91 9382914589`  
@@ -16,12 +16,12 @@ A complete, multi-page, responsive travel agency web application built with **Ne
 ### Public Website Pages
 - `/` — Home Page (hero banner, quick enquiry/search bar, company intro, featured destinations, popular tour packages, why choose us, verified customer reviews section, gallery preview, contact CTA)
 - `/destinations` — Destinations overview
-- `/destinations/[slug]` — Detailed guides for **Darjeeling**, **Sikkim**, and **Nepal** (plus any destinations added via Admin)
+- `/destinations/[slug]` — Detailed guides for **Darjeeling**, **Sikkim**, **Nepal**, and **Bhutan** (plus any destinations added via Admin)
 - `/packages` — Filterable Tour Packages catalog (by destination, duration, and search keyword)
 - `/packages/[slug]` — Full package detail page (interactive image gallery, highlights, day-by-day itinerary, inclusions, exclusions, price or `Price on Request`, Book Now & WhatsApp buttons)
 - `/enquiry` — Full Booking / Enquiry system with Zod client & server validation, Supabase persistence, real acknowledgement reference code, and WhatsApp enquiry integration
 - `/about` — Company profile, mission, travel services, and NJP/Siliguri location
-- `/gallery` — Category-filtered gallery (`Darjeeling`, `Sikkim`, `Nepal`, `Experiences`) with full-screen keyboard-accessible lightbox
+- `/gallery` — Category-filtered gallery (`Darjeeling`, `Sikkim`, `Nepal`, `Bhutan`, `Experiences`) with full-screen keyboard-accessible lightbox
 - `/contact` — Direct Phone/WhatsApp/Email cards, validated contact form, and Google Maps embed for NJP Station Road, Siliguri
 - Floating WhatsApp button on every public page
 - SEO metadata, OpenGraph tags, JSON-LD `TravelAgency` structured data, `/sitemap.xml`, and `/robots.txt`
@@ -46,11 +46,12 @@ A complete, multi-page, responsive travel agency web application built with **Ne
 
 ---
 
-## Included Tour Packages (12 Seeded)
+## Included Tour Packages (16 Seeded)
 
 **Darjeeling:** 2 Nights / 3 Days, 3 Nights / 4 Days, 4 Nights / 5 Days  
 **Sikkim:** Gangtok City & Culture Tour, Gangtok + Tsomgo Lake Tour, North Sikkim Tour (Lachung & Yumthang), Pelling West Sikkim Tour, Custom Sikkim Tour  
-**Nepal:** Kathmandu Heritage Tour, Pokhara Lake & Himalaya Tour, Kathmandu + Pokhara Combo Tour, Custom Nepal Tour
+**Nepal:** Kathmandu Heritage Tour, Pokhara Lake & Himalaya Tour, Kathmandu + Pokhara Combo Tour, Custom Nepal Tour  
+**Bhutan:** Thimphu & Paro Essentials (4N/5D), Classic Bhutan (Thimphu, Punakha & Paro — 5N/6D), Bhutan Valley & Monastery Escape (6N/7D), Custom Bhutan Tour
 
 ---
 

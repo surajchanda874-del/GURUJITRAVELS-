@@ -40,13 +40,13 @@ export default async function HomePage() {
       getSiteContent(),
     ]);
 
-  const featuredPackages = packages.filter((p) => p.is_featured).slice(0, 6);
+  const featuredPackages = packages.filter((p) => p.is_featured).slice(0, 8);
   const displayPackages =
-    featuredPackages.length > 0 ? featuredPackages : packages.slice(0, 6);
+    featuredPackages.length > 0 ? featuredPackages : packages.slice(0, 8);
   const previewGallery = gallery.slice(0, 6);
 
   const waGeneral = buildWhatsAppUrl(
-    "Hello GURUJI TRAVELS! I would like help planning a Darjeeling / Sikkim / Nepal tour."
+    "Hello GURUJI TRAVELS! I would like help planning a Darjeeling / Sikkim / Nepal / Bhutan tour."
   );
 
   const whyChooseItems = [
@@ -72,7 +72,7 @@ export default async function HomePage() {
       icon: FileCheck2,
       title: "Permit & Route Guidance",
       description:
-        "Clear documentation checklists and coordination support for Sikkim Protected Area Permits and Nepal cross-border travel.",
+        "Clear documentation checklists and coordination support for Sikkim Protected Area Permits, Nepal, and Bhutan cross-border travel.",
     },
     {
       icon: ShieldCheck,
@@ -161,7 +161,7 @@ export default async function HomePage() {
               Welcome to {SITE_BRAND.name}
             </span>
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-navy-900 leading-tight">
-              Your Trusted Gateway to Darjeeling, Sikkim &amp; Nepal
+              Your Trusted Gateway to Darjeeling, Sikkim, Nepal &amp; Bhutan
             </h2>
             <p className="text-base text-muted leading-relaxed">
               {siteContent.company.intro}
@@ -173,7 +173,7 @@ export default async function HomePage() {
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
               {[
                 { label: "Location", value: "NJP Station Rd, Siliguri" },
-                { label: "Core Circuits", value: "Darjeeling • Sikkim • Nepal" },
+                { label: "Core Circuits", value: "Darjeeling • Sikkim • Nepal • Bhutan" },
                 { label: "Pricing Policy", value: "Transparent Custom Quotes" },
               ].map((stat) => (
                 <div
@@ -270,7 +270,7 @@ export default async function HomePage() {
                 Featured Destinations
               </span>
               <h2 className="font-display text-3xl sm:text-4xl font-bold text-navy-900">
-                Three Iconic Himalayan Regions
+                Four Iconic Himalayan Regions
               </h2>
               <p className="text-sm sm:text-base text-muted">
                 Explore detailed travel guides, key attractions, best seasons, and customizable tour options.
@@ -285,7 +285,7 @@ export default async function HomePage() {
             </Link>
           </Reveal>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-7">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {destinations.map((dest, idx) => (
               <Reveal key={dest.id} delayMs={idx * 90}>
                 <DestinationCard
@@ -324,9 +324,9 @@ export default async function HomePage() {
             </Link>
           </Reveal>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {displayPackages.map((pkg, idx) => (
-              <Reveal key={pkg.id} delayMs={(idx % 3) * 80}>
+              <Reveal key={pkg.id} delayMs={(idx % 4) * 70}>
                 <PackageCard pkg={pkg} />
               </Reveal>
             ))}
@@ -509,7 +509,7 @@ export default async function HomePage() {
                   Start Planning Today
                 </span>
                 <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight">
-                  Ready to Plan Your Darjeeling, Sikkim or Nepal Journey?
+                  Ready to Plan Your Darjeeling, Sikkim, Nepal or Bhutan Journey?
                 </h2>
                 <p className="text-sm sm:text-base text-white/80 leading-relaxed max-w-2xl">
                   Tell us your dates, number of travellers, and preferred destinations. We will prepare a practical itinerary and clear quote with no obligation.

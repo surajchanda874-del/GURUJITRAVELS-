@@ -5,9 +5,9 @@ import { PackagesFilterClient } from "@/components/PackagesFilterClient";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Tour Packages — Darjeeling, Sikkim & Nepal",
+  title: "Tour Packages — Darjeeling, Sikkim, Nepal & Bhutan",
   description:
-    "Browse customizable Darjeeling (2N/3D, 3N/4D, 4N/5D), Sikkim (Gangtok, Tsomgo, North Sikkim, Pelling), and Nepal (Kathmandu & Pokhara) tour packages from GURUJI TRAVELS.",
+    "Browse customizable Darjeeling (2N/3D, 3N/4D, 4N/5D), Sikkim (Gangtok, Tsomgo, North Sikkim, Pelling), Nepal (Kathmandu & Pokhara), and Bhutan (Thimphu, Punakha & Paro) tour packages from GURUJI TRAVELS.",
 };
 
 export default async function PackagesPage({
@@ -32,7 +32,7 @@ export default async function PackagesPage({
             Tour Packages
           </h1>
           <p className="text-base text-white/80 max-w-2xl leading-relaxed">
-            Explore our core Darjeeling, Sikkim, and Nepal itineraries. Where rates are listed as &ldquo;Price on Request&rdquo;, our team shares a real season quotation tailored to your dates, hotel tier, and group size.
+            Explore our core Darjeeling, Sikkim, Nepal, and Bhutan itineraries. Where rates are listed as &ldquo;Price on Request&rdquo;, our team shares a real season quotation tailored to your dates, hotel tier, and group size.
           </p>
         </div>
       </section>

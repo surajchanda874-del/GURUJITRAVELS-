@@ -3,7 +3,7 @@ import { CompanyContent, Destination, GalleryImage, HeroContent, TourPackage } f
 export const SITE_BRAND = {
   name: "GURUJI TRAVELS",
   tagline: "YOUR JOURNEY, OUR RESPONSIBILITY.",
-  focus: "DARJEELING | SIKKIM | NEPAL",
+  focus: "DARJEELING | SIKKIM | NEPAL | BHUTAN",
   phoneDisplay: "+91 9382914589",
   phoneHref: "tel:+919382914589",
   secondaryPhoneDisplay: "+91 9932055203",
@@ -20,7 +20,7 @@ export const SITE_BRAND = {
 } as const;
 
 export const DEFAULT_HERO_CONTENT: HeroContent = {
-  eyebrow: "DARJEELING  |  SIKKIM  |  NEPAL",
+  eyebrow: "DARJEELING  |  SIKKIM  |  NEPAL  |  BHUTAN",
   headline: "GURUJI TRAVELS",
   tagline: "YOUR JOURNEY, OUR RESPONSIBILITY.",
   subheadline:
@@ -38,7 +38,7 @@ export const DEFAULT_COMPANY_CONTENT: CompanyContent = {
   address: SITE_BRAND.address,
   officeHours: "Contact us on Phone or WhatsApp for current desk timings",
   intro:
-    "Located on NJP Station Road in Siliguri — the natural gateway to the Eastern Himalayas — Guruji Travels plans comfortable, personalized tours across Darjeeling, Sikkim, and Nepal.",
+    "Located on NJP Station Road in Siliguri — the natural gateway to the Eastern Himalayas — Guruji Travels plans comfortable, personalized tours across Darjeeling, Sikkim, Nepal, and Bhutan.",
   mission:
     "To make every Himalayan journey clear, comfortable, and well-coordinated by providing honest guidance, dependable transfers, and itineraries built around each traveller's pace and budget.",
 };
@@ -166,6 +166,47 @@ export const DEFAULT_DESTINATIONS: Destination[] = [
       "/images/hero-himalayas.jpg",
     ],
     sort_order: 3,
+    is_featured: true,
+    is_active: true,
+  },
+  {
+    id: "dest-bhutan",
+    slug: "bhutan",
+    name: "Bhutan",
+    region_label: "Thimphu, Paro & Punakha",
+    short_description:
+      "Cliffside monasteries, fortress dzongs, pine-filled valleys, high mountain passes, and serene Himalayan culture.",
+    overview:
+      "Known as the Land of the Thunder Dragon, Bhutan blends dramatic forested valleys, vibrant Buddhist heritage, traditional wooden architecture, and tranquil mountain passes. Easily connected overland from Siliguri / NJP / Bagdogra via the Jaigaon–Phuentsholing border, Bhutan offers unforgettable journeys through Thimphu, Punakha, Paro, and Phobjikha.",
+    hero_image_url: "/images/sikkim-north.jpg",
+    best_time_to_visit:
+      "March to May (spring blossoms and clear skies) and September to November (crisp mountain air and vibrant cultural festivals). Winter offers clear views with cold nights; June to August brings monsoon rain.",
+    recommended_duration: "4 Nights / 5 Days to 6 Nights / 7 Days (customizable)",
+    travel_info:
+      "Land entry from Siliguri / NJP / Bagdogra via Jaigaon–Phuentsholing border (approx. 4–5 hours by road to Jaigaon), or fly to Paro International Airport. Indian nationals require valid Passport or Voter ID, entry permits, and applicable Sustainable Development Fee (SDF) as per current Bhutan government regulations — verify latest rules before departure.",
+    attractions: [
+      "Paro Taktsang (Tiger's Nest Monastery)",
+      "Punakha Dzong & Suspension Bridge",
+      "Dochula Pass (108 Chortens)",
+      "Buddha Dordenma Statue, Thimphu",
+      "Tashichho Dzong & Memorial Chorten",
+      "Rinpung Dzong & National Museum, Paro",
+      "Chele La Pass (optional excursion)",
+      "Chimi Lhakhang (Fertility Temple)",
+      "Phobjikha Valley & Gangtey Monastery",
+    ],
+    highlights: [
+      "Jaigaon / Phuentsholing pickup & transfer coordination",
+      "Guidance on Bhutan entry permits & required ID documents",
+      "Scenic drives across Dochula Pass & valley rivers",
+      "Private vehicle & custom pacing for families & groups",
+    ],
+    gallery_urls: [
+      "/images/sikkim-north.jpg",
+      "/images/hero-himalayas.jpg",
+      "/images/sikkim-main.jpg",
+    ],
+    sort_order: 4,
     is_featured: true,
     is_active: true,
   },
@@ -898,6 +939,266 @@ export const DEFAULT_PACKAGES: TourPackage[] = [
     is_active: true,
     sort_order: 12,
   },
+  {
+    id: "pkg-bhutan-thimphu-paro",
+    slug: "bhutan-thimphu-paro",
+    destination_slug: "bhutan",
+    name: "Thimphu & Paro Essentials — 4 Nights / 5 Days",
+    duration: "4 Nights / 5 Days",
+    nights: 4,
+    days: 5,
+    price: null,
+    currency: "INR",
+    price_label: "Price on Request",
+    summary:
+      "A smooth introduction to Bhutan covering Phuentsholing entry, Thimphu's cultural landmarks, Paro valley, and the iconic Tiger's Nest hike.",
+    highlights: [
+      "NJP / Bagdogra to Jaigaon–Phuentsholing border transfer",
+      "Buddha Dordenma, Memorial Chorten & Tashichho Dzong",
+      "Paro Taktsang (Tiger's Nest) trek day",
+      "Entry permit checklist & coordination guidance",
+    ],
+    itinerary: [
+      {
+        day: 1,
+        title: "NJP / Bagdogra to Phuentsholing",
+        description:
+          "Pickup from NJP Station or Bagdogra Airport and drive through Dooars plains to Jaigaon / Phuentsholing border. Complete entry formalities as required and overnight in Phuentsholing.",
+      },
+      {
+        day: 2,
+        title: "Phuentsholing to Thimphu",
+        description:
+          "Drive uphill through winding forested ridges and river valleys to Bhutan's capital, Thimphu. Check in and relax in the evening near Clock Tower Square.",
+      },
+      {
+        day: 3,
+        title: "Thimphu Sightseeing & Transfer to Paro",
+        description:
+          "Visit Buddha Dordenma, National Memorial Chorten, Folk Heritage Museum, and Tashichho Dzong (outer/open hours). Afternoon scenic drive to Paro.",
+      },
+      {
+        day: 4,
+        title: "Paro Sightseeing & Tiger's Nest Hike",
+        description:
+          "Morning excursion to Paro Taktsang (Tiger's Nest Monastery) — optional viewpoint walk or full hike. Later visit Rinpung Dzong and Paro town.",
+      },
+      {
+        day: 5,
+        title: "Return to Phuentsholing / Onward Drop",
+        description:
+          "After breakfast, drive down toward Phuentsholing and continue to NJP / Bagdogra (or Paro Airport if flying out).",
+      },
+    ],
+    inclusions: [
+      "Private vehicle transfers per finalized route",
+      "Hotel accommodation as selected during enquiry",
+      "Meal plan agreed in final quotation",
+      "Sightseeing & permit coordination guidance",
+    ],
+    exclusions: [
+      "Bhutan Sustainable Development Fee (SDF) & permit fees unless quoted",
+      "Train / air tickets & travel insurance",
+      "Monument entry tickets & guide fees if applicable",
+      "Personal expenses & meals not specified",
+    ],
+    gallery_urls: ["/images/sikkim-north.jpg", "/images/hero-himalayas.jpg"],
+    cover_image_url: "/images/sikkim-north.jpg",
+    is_featured: true,
+    is_active: true,
+    sort_order: 13,
+  },
+  {
+    id: "pkg-bhutan-highlights",
+    slug: "bhutan-classic-tour",
+    destination_slug: "bhutan",
+    name: "Classic Bhutan (Thimphu, Punakha & Paro)",
+    duration: "5 Nights / 6 Days",
+    nights: 5,
+    days: 6,
+    price: null,
+    currency: "INR",
+    price_label: "Price on Request",
+    summary:
+      "Our complete Bhutan circuit linking Phuentsholing, Thimphu, Dochula Pass, majestic Punakha Dzong, and Paro's cliffside monastery.",
+    highlights: [
+      "Dochula Pass (108 chortens) Himalayan viewpoint",
+      "Punakha Dzong & Suspension Bridge",
+      "Thimphu monuments & cultural sites",
+      "Paro Taktsang (Tiger's Nest) excursion",
+    ],
+    itinerary: [
+      {
+        day: 1,
+        title: "Arrival at Phuentsholing",
+        description:
+          "Meet our team at NJP / Bagdogra and transfer to Jaigaon / Phuentsholing. Complete border entry steps and overnight stay.",
+      },
+      {
+        day: 2,
+        title: "Phuentsholing to Thimphu",
+        description:
+          "Scenic mountain drive to Thimphu. Check in, rest, and explore local craft markets in the evening.",
+      },
+      {
+        day: 3,
+        title: "Thimphu to Punakha via Dochula Pass",
+        description:
+          "Visit Buddha Dordenma and Memorial Chorten, then cross Dochula Pass (108 Chortens) with sweeping Himalayan views on the way to Punakha. Visit Punakha Dzong and Suspension Bridge.",
+      },
+      {
+        day: 4,
+        title: "Punakha to Paro",
+        description:
+          "After breakfast, drive via Chimi Lhakhang back across Dochula Pass toward Paro Valley. Evening leisure in Paro.",
+      },
+      {
+        day: 5,
+        title: "Tiger's Nest Monastery & Paro Sights",
+        description:
+          "Dedicated day for the iconic Paro Taktsang (Tiger's Nest) hike or lower viewpoint, followed by Rinpung Dzong and local shopping.",
+      },
+      {
+        day: 6,
+        title: "Departure Transfer",
+        description:
+          "Check out after breakfast and proceed back toward Phuentsholing and NJP / Bagdogra (or Paro Airport).",
+      },
+    ],
+    inclusions: [
+      "Private vehicle transfers & sightseeing",
+      "5 nights hotel stay (category confirmed in quote)",
+      "Meal plan as specified in final quotation",
+      "Permit documentation guidance",
+    ],
+    exclusions: [
+      "SDF & official permit fees unless explicitly quoted",
+      "Rail / air fares & travel insurance",
+      "Entry fees, optional pony rides & personal expenses",
+      "Anything not listed in inclusions",
+    ],
+    gallery_urls: ["/images/sikkim-north.jpg", "/images/hero-himalayas.jpg"],
+    cover_image_url: "/images/sikkim-north.jpg",
+    is_featured: true,
+    is_active: true,
+    sort_order: 14,
+  },
+  {
+    id: "pkg-bhutan-phobjikha",
+    slug: "bhutan-valley-escape",
+    destination_slug: "bhutan",
+    name: "Bhutan Valley & Monastery Escape — 6 Nights / 7 Days",
+    duration: "6 Nights / 7 Days",
+    nights: 6,
+    days: 7,
+    price: null,
+    currency: "INR",
+    price_label: "Price on Request",
+    summary:
+      "An unhurried Bhutan journey adding the serene glacial meadows of Phobjikha Valley and Gangtey Monastery alongside Thimphu, Punakha & Paro.",
+    highlights: [
+      "Quiet alpine stay in Phobjikha Valley & Gangtey Monastery",
+      "Punakha Dzong, Dochula Pass & Chimi Lhakhang",
+      "Thimphu & Paro classic sightseeing",
+      "Flexible pace suited for families & photographers",
+    ],
+    itinerary: [
+      {
+        day: 1,
+        title: "NJP / Bagdogra to Phuentsholing",
+        description: "Road transfer to the Bhutan border town of Phuentsholing and overnight stay.",
+      },
+      {
+        day: 2,
+        title: "Phuentsholing to Thimphu",
+        description: "Scenic drive up into Thimphu Valley with relaxing evening leisure.",
+      },
+      {
+        day: 3,
+        title: "Thimphu to Punakha",
+        description: "Cross Dochula Pass after Thimphu morning visits and explore Punakha Dzong.",
+      },
+      {
+        day: 4,
+        title: "Punakha to Phobjikha Valley",
+        description: "Drive to tranquil Phobjikha Valley and visit Gangtey Monastery overlooking wide glacial meadows.",
+      },
+      {
+        day: 5,
+        title: "Phobjikha to Paro",
+        description: "Return across mountain passes toward Paro Valley and unwind for the evening.",
+      },
+      {
+        day: 6,
+        title: "Paro & Tiger's Nest Excursion",
+        description: "Full-day Paro sightseeing featuring Tiger's Nest Monastery and Rinpung Dzong.",
+      },
+      {
+        day: 7,
+        title: "Departure Transfer",
+        description: "Drive back to Phuentsholing and onward to NJP / Bagdogra (or Paro Airport).",
+      },
+    ],
+    inclusions: [
+      "Private vehicle transfers & sightseeing",
+      "6 nights hotel stay per finalized quote",
+      "Meal plan as confirmed in booking quote",
+    ],
+    exclusions: [
+      "SDF, permit charges & mandatory guide fees unless quoted",
+      "Flights / train tickets & travel insurance",
+      "Entry tickets & personal expenses",
+    ],
+    gallery_urls: ["/images/sikkim-north.jpg", "/images/hero-himalayas.jpg"],
+    cover_image_url: "/images/hero-himalayas.jpg",
+    is_featured: false,
+    is_active: true,
+    sort_order: 15,
+  },
+  {
+    id: "pkg-bhutan-custom",
+    slug: "bhutan-custom-tour",
+    destination_slug: "bhutan",
+    name: "Custom Bhutan Tour",
+    duration: "Custom Duration",
+    nights: 5,
+    days: 6,
+    price: null,
+    currency: "INR",
+    price_label: "Custom Quote",
+    summary:
+      "Design a bespoke Bhutan journey including Thimphu, Punakha, Paro, Phobjikha, Bumthang, or Siliguri / Dooars extensions.",
+    highlights: [
+      "Custom dates, hotel tier & vehicle options",
+      "Border pickup via Phuentsholing or Paro flight",
+      "Option to combine with Darjeeling or Sikkim",
+      "Transparent itemized quotation before confirming",
+    ],
+    itinerary: [
+      {
+        day: 1,
+        title: "Share Your Travel Plan",
+        description: "Tell us your preferred dates, group size, and whether you plan to enter via Phuentsholing or Paro Airport.",
+      },
+      {
+        day: 2,
+        title: "Custom Itinerary & Requirements",
+        description: "We prepare a practical day-by-day route and list current documentation / SDF requirements.",
+      },
+      {
+        day: 3,
+        title: "Approve Your Final Quote",
+        description: "Review all inclusions, exclusions, and actual season rates before confirming your trip.",
+      },
+    ],
+    inclusions: ["Customized per finalized quotation"],
+    exclusions: ["Customized per finalized quotation"],
+    gallery_urls: ["/images/sikkim-north.jpg", "/images/hero-himalayas.jpg"],
+    cover_image_url: "/images/sikkim-north.jpg",
+    is_featured: false,
+    is_active: true,
+    sort_order: 16,
+  },
 ];
 
 export const DEFAULT_GALLERY_IMAGES: GalleryImage[] = [
@@ -966,11 +1267,20 @@ export const DEFAULT_GALLERY_IMAGES: GalleryImage[] = [
   },
   {
     id: "gal-8",
+    title: "Alpine Valley Horizon, Bhutan",
+    category: "Bhutan",
+    image_url: "/images/sikkim-north.jpg",
+    caption: "Misty forested valleys & snow peaks inspiring Bhutan journeys (replace with your Bhutan photos in Admin).",
+    sort_order: 8,
+    is_featured: true,
+  },
+  {
+    id: "gal-9",
     title: "Eastern Himalayan Horizon",
     category: "Experiences",
     image_url: "/images/hero-himalayas.jpg",
     caption: "Scenic journeys starting from NJP Station Road, Siliguri.",
-    sort_order: 8,
+    sort_order: 9,
     is_featured: true,
   },
 ];

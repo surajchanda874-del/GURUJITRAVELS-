@@ -11,6 +11,7 @@ const CATEGORIES: Array<"All" | GalleryImage["category"]> = [
   "Darjeeling",
   "Sikkim",
   "Nepal",
+  "Bhutan",
   "Experiences",
 ];
 

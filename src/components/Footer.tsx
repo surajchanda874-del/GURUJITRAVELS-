@@ -7,7 +7,7 @@ import { buildWhatsAppUrl } from "@/lib/utils";
 export function Footer() {
   const year = new Date().getFullYear();
   const waUrl = buildWhatsAppUrl(
-    "Hello Guruji Travels! I would like to enquire about a Darjeeling / Sikkim / Nepal tour package."
+    "Hello Guruji Travels! I would like to enquire about a Darjeeling / Sikkim / Nepal / Bhutan tour package."
   );
 
   return (
@@ -31,7 +31,7 @@ export function Footer() {
                   GURUJI <span className="text-orange-400">TRAVELS</span>
                 </p>
                 <p className="text-[11px] font-semibold tracking-[0.14em] text-orange-300 uppercase">
-                  Darjeeling | Sikkim | Nepal
+                  Darjeeling | Sikkim | Nepal | Bhutan
                 </p>
               </div>
             </Link>
@@ -99,6 +99,14 @@ export function Footer() {
                   className="hover:text-orange-400 transition-colors"
                 >
                   Nepal (Kathmandu &amp; Pokhara)
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/destinations/bhutan"
+                  className="hover:text-orange-400 transition-colors"
+                >
+                  Bhutan (Thimphu, Punakha &amp; Paro)
                 </Link>
               </li>
               <li>

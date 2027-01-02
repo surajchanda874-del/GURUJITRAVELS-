@@ -143,7 +143,7 @@ export function PackagesFilterClient({
             No matching packages found
           </p>
           <p className="mt-2 text-sm text-muted">
-            Try clearing your filters or send us a custom enquiry — we design flexible trips across Darjeeling, Sikkim, and Nepal.
+            Try clearing your filters or send us a custom enquiry — we design flexible trips across Darjeeling, Sikkim, Nepal, and Bhutan.
           </p>
           <button
             type="button"

@@ -28,11 +28,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "GURUJI TRAVELS | Darjeeling, Sikkim & Nepal Tour Packages",
+    default: "GURUJI TRAVELS | Darjeeling, Sikkim, Nepal & Bhutan Tour Packages",
     template: "%s | GURUJI TRAVELS",
   },
   description:
-    "GURUJI TRAVELS — Your Journey, Our Responsibility. Customized Darjeeling, Sikkim & Nepal tours from NJP Station Road, Siliguri. Call +91 9382914589 / +91 9932055203 or email rajchanda537@gmail.com.",
+    "GURUJI TRAVELS — Your Journey, Our Responsibility. Customized Darjeeling, Sikkim, Nepal & Bhutan tours from NJP Station Road, Siliguri. Call +91 9382914589 / +91 9932055203 or email rajchanda537@gmail.com.",
   keywords: [
     "Guruji Travels",
     "Siliguri travel agency",
@@ -44,12 +44,14 @@ export const metadata: Metadata = {
     "Pelling tour",
     "Nepal tour packages",
     "Kathmandu Pokhara tour",
+    "Bhutan tour packages",
+    "Thimphu Paro Punakha tour",
   ],
   openGraph: {
     type: "website",
     locale: "en_IN",
     siteName: SITE_BRAND.name,
-    title: "GURUJI TRAVELS | Darjeeling | Sikkim | Nepal",
+    title: "GURUJI TRAVELS | Darjeeling | Sikkim | Nepal | Bhutan",
     description:
       "YOUR JOURNEY, OUR RESPONSIBILITY. Trusted Himalayan tour planning from NJP Station Road, Siliguri, West Bengal.",
     images: [
@@ -63,7 +65,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "GURUJI TRAVELS | Darjeeling, Sikkim & Nepal Tours",
+    title: "GURUJI TRAVELS | Darjeeling, Sikkim, Nepal & Bhutan Tours",
     description:
       "YOUR JOURNEY, OUR RESPONSIBILITY. Customized tours from NJP Station Road, Siliguri.",
     images: ["/images/hero-himalayas.jpg"],
@@ -85,7 +87,7 @@ export default function RootLayout({
     name: SITE_BRAND.name,
     slogan: SITE_BRAND.tagline,
     description:
-      "Tour and travel agency in Siliguri specializing in Darjeeling, Sikkim, and Nepal journeys.",
+      "Tour and travel agency in Siliguri specializing in Darjeeling, Sikkim, Nepal, and Bhutan journeys.",
     telephone: [SITE_BRAND.phoneDisplay, SITE_BRAND.secondaryPhoneDisplay],
     email: SITE_BRAND.email,
     address: {
@@ -95,7 +97,7 @@ export default function RootLayout({
       addressRegion: "West Bengal",
       addressCountry: "IN",
     },
-    areaServed: ["Darjeeling", "Sikkim", "Nepal", "Siliguri"],
+    areaServed: ["Darjeeling", "Sikkim", "Nepal", "Bhutan", "Siliguri"],
   };
 
   return (

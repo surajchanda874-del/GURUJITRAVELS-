@@ -50,7 +50,7 @@ export function QuickEnquiryBar({ destinations }: QuickEnquiryBarProps) {
           onChange={(e) => setDestination(e.target.value)}
           className="w-full h-12 rounded-xl border border-border-soft bg-navy-50/50 px-3.5 text-sm font-medium text-navy-900 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500"
         >
-          <option value="">All Destinations (Darjeeling / Sikkim / Nepal)</option>
+          <option value="">All Destinations (Darjeeling / Sikkim / Nepal / Bhutan)</option>
           {destinations.map((d) => (
             <option key={d.slug} value={d.slug}>
               {d.name}

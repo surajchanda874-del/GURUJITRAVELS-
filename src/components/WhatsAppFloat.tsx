@@ -5,7 +5,7 @@ import { buildWhatsAppUrl } from "@/lib/utils";
 
 export function WhatsAppFloat() {
   const url = buildWhatsAppUrl(
-    "Hello Guruji Travels! I am planning a trip to Darjeeling / Sikkim / Nepal and would like more details."
+    "Hello Guruji Travels! I am planning a trip to Darjeeling / Sikkim / Nepal / Bhutan and would like more details."
   );
 
   return (

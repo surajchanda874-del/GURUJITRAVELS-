@@ -49,7 +49,7 @@ export interface TourPackage {
 export interface GalleryImage {
   id: string;
   title: string;
-  category: "Darjeeling" | "Sikkim" | "Nepal" | "Experiences";
+  category: "Darjeeling" | "Sikkim" | "Nepal" | "Bhutan" | "Experiences";
   image_url: string;
   caption: string | null;
   storage_path?: string | null;

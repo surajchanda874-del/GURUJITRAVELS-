@@ -12,7 +12,7 @@ export default function NotFound() {
           Page Not Found
         </h1>
         <p className="text-sm text-muted leading-relaxed">
-          The route you are looking for does not exist or may have been moved. Head back to explore Darjeeling, Sikkim, and Nepal tours.
+          The route you are looking for does not exist or may have been moved. Head back to explore Darjeeling, Sikkim, Nepal, and Bhutan tours.
         </p>
         <Link
           href="/"

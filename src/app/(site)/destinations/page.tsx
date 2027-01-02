@@ -7,9 +7,9 @@ import { DestinationCard } from "@/components/DestinationCard";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Destinations — Darjeeling, Sikkim & Nepal",
+  title: "Destinations — Darjeeling, Sikkim, Nepal & Bhutan",
   description:
-    "Explore detailed travel guides, attractions, best seasons, and tour packages for Darjeeling, Sikkim, and Nepal with GURUJI TRAVELS.",
+    "Explore detailed travel guides, attractions, best seasons, and tour packages for Darjeeling, Sikkim, Nepal, and Bhutan with GURUJI TRAVELS.",
 };
 
 export default async function DestinationsPage() {
@@ -23,7 +23,7 @@ export default async function DestinationsPage() {
       <section className="bg-navy-900 text-white py-16 sm:py-20">
         <div className="container-max space-y-4">
           <span className="text-xs font-bold uppercase tracking-[0.18em] text-orange-400">
-            DARJEELING | SIKKIM | NEPAL
+            DARJEELING | SIKKIM | NEPAL | BHUTAN
           </span>
           <h1 className="font-display text-4xl sm:text-5xl font-bold">
             Our Himalayan Destinations
@@ -35,7 +35,7 @@ export default async function DestinationsPage() {
       </section>
 
       <section className="container-max py-14 sm:py-20 space-y-12">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-7">
           {destinations.map((dest) => (
             <DestinationCard
               key={dest.id}
@@ -50,7 +50,7 @@ export default async function DestinationsPage() {
         <div className="rounded-2xl bg-navy-50 border border-border-soft p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div>
             <h2 className="text-xl font-bold text-navy-900">
-              Want to combine Darjeeling, Sikkim &amp; Nepal?
+              Want to combine Darjeeling, Sikkim, Nepal &amp; Bhutan?
             </h2>
             <p className="text-sm text-muted mt-1">
               We can craft a single multi-destination itinerary starting from NJP Station or Bagdogra Airport.

@@ -30,7 +30,7 @@ export default async function ContactPage() {
             Contact {SITE_BRAND.name}
           </h1>
           <p className="text-base text-white/80 max-w-2xl leading-relaxed">
-            Call, WhatsApp, email, or visit our desk near NJP Station Road in Siliguri for Darjeeling, Sikkim, and Nepal travel planning.
+            Call, WhatsApp, email, or visit our desk near NJP Station Road in Siliguri for Darjeeling, Sikkim, Nepal, and Bhutan travel planning.
           </p>
         </div>
       </section>
